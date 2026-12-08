@@ -381,6 +381,10 @@ img {
     min-width: 0;
 }
 
+.hero-notices .alert-panel-full {
+    grid-column: 1 / -1;
+}
+
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
